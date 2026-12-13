@@ -1,0 +1,7 @@
+etapa,status,detalhe
+tela_pyautogui,OK,resolucao=1920x1080 | failsafe=True | pause=0.25
+janela_alvo,OK,janela 'ERP Legado - Contas a Pagar' ativada
+captura_antes,OK,C:\Users\nicks\prova_rpa_2sem_2026\robo\saida\evidencias\antes.png
+digitacao_aprovados,OK,aprovados_encontrados=7 | processados=7
+captura_depois,OK,C:\Users\nicks\prova_rpa_2sem_2026\robo\saida\evidencias\depois.png
+contagem_final,OK,total_aprovados=7 | digitados=7

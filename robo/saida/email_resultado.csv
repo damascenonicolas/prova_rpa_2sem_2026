@@ -1,0 +1,2 @@
+destinatario,assunto,status,detalhe
+gestor@contafacil.local,[ContaFacilBot] Resumo Execucao RPA - RA 6326314,SIMULADO_OK,host=localhost:1025 | modo_producao=False
